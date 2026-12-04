@@ -5,6 +5,6 @@
   "shell-version": ["48", "49", "50", "51"],
   "settings-schema": "org.gnome.shell.extensions.klipy-gifs",
   "gettext-domain": "klipy-gifs",
-  "url": "",
+  "url": "https://github.com/ULilBagel/klipy-ext",
   "version-name": "0.1.0"
 }
