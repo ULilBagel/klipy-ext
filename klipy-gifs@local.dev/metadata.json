@@ -1,0 +1,10 @@
+{
+  "uuid": "klipy-gifs@local.dev",
+  "name": "Klipy GIFs",
+  "description": "Search KLIPY for GIFs from the top bar and copy them with one click. Trending GIFs, live search, animated previews and a global shortcut.",
+  "shell-version": ["48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.klipy-gifs",
+  "gettext-domain": "klipy-gifs",
+  "url": "",
+  "version-name": "0.1.0"
+}

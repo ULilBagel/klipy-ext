@@ -1,0 +1,7 @@
+{
+  "uuid": "unsafe-mode@klipy-dev",
+  "name": "Unsafe mode (dev only)",
+  "description": "Enables org.gnome.Shell.Eval in a headless test shell. Never install this in a real session.",
+  "shell-version": ["48", "49", "50", "51"],
+  "version-name": "0.0.1"
+}

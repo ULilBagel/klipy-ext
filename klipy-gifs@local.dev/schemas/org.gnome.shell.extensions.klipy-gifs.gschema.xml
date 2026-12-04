@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="klipy-gifs">
+  <schema id="org.gnome.shell.extensions.klipy-gifs" path="/org/gnome/shell/extensions/klipy-gifs/">
+
+    <key name="api-key" type="s">
+      <default>''</default>
+      <summary>KLIPY API key</summary>
+      <description>App key created in the KLIPY Partner Panel (partner.klipy.com).</description>
+    </key>
+
+    <key name="api-base-url" type="s">
+      <default>'https://api.klipy.com'</default>
+      <summary>KLIPY API base URL</summary>
+      <description>Only change this for development against a mock server.</description>
+    </key>
+
+    <key name="customer-id" type="s">
+      <default>''</default>
+      <summary>Anonymous customer id</summary>
+      <description>Random UUID generated on first run and sent to KLIPY so trending and recents can be personalised. Clear it to generate a new one.</description>
+    </key>
+
+    <key name="locale" type="s">
+      <default>''</default>
+      <summary>Locale / country code</summary>
+      <description>ISO 3166 alpha-2 country code (us, uk, de…). Empty means derive it from the system language.</description>
+    </key>
+
+    <key name="content-filter" type="s">
+      <choices>
+        <choice value="off"/>
+        <choice value="low"/>
+        <choice value="medium"/>
+        <choice value="high"/>
+      </choices>
+      <default>'medium'</default>
+      <summary>Content safety filter</summary>
+    </key>
+
+    <key name="copy-mode" type="s">
+      <choices>
+        <choice value="url"/>
+        <choice value="image"/>
+      </choices>
+      <default>'url'</default>
+      <summary>What a left click copies</summary>
+      <description>"url" copies the GIF link as text; "image" copies the GIF file itself (image/gif). Right click does the other one.</description>
+    </key>
+
+    <key name="copy-quality" type="s">
+      <choices>
+        <choice value="hd"/>
+        <choice value="md"/>
+        <choice value="sm"/>
+      </choices>
+      <default>'hd'</default>
+      <summary>Which rendition to copy</summary>
+    </key>
+
+    <key name="close-on-copy" type="b">
+      <default>true</default>
+      <summary>Close the popup after copying</summary>
+    </key>
+
+    <key name="show-osd" type="b">
+      <default>true</default>
+      <summary>Show an on-screen confirmation after copying</summary>
+    </key>
+
+    <key name="animate-previews" type="s">
+      <choices>
+        <choice value="always"/>
+        <choice value="hover"/>
+        <choice value="never"/>
+      </choices>
+      <default>'always'</default>
+      <summary>When to animate GIF previews</summary>
+      <description>"always" animates every preview, "hover" only the one under the pointer, "never" shows still images.</description>
+    </key>
+
+    <key name="grid-columns" type="i">
+      <range min="2" max="6"/>
+      <default>3</default>
+      <summary>Columns in the GIF grid</summary>
+    </key>
+
+    <key name="grid-rows" type="i">
+      <range min="2" max="6"/>
+      <default>3</default>
+      <summary>Visible rows before scrolling</summary>
+    </key>
+
+    <key name="thumbnail-size" type="i">
+      <range min="90" max="240"/>
+      <default>140</default>
+      <summary>Thumbnail cell size in pixels</summary>
+    </key>
+
+    <key name="per-page" type="i">
+      <range min="8" max="50"/>
+      <default>24</default>
+      <summary>GIFs fetched per page</summary>
+    </key>
+
+    <key name="toggle-shortcut" type="as">
+      <default><![CDATA[['<Super>g']]]></default>
+      <summary>Keyboard shortcut to open the GIF picker</summary>
+    </key>
+
+  </schema>
+</schemalist>

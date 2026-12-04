@@ -1,0 +1,3 @@
+*.shell-extension.zip
+dev/out/
+klipy-gifs@local.dev/schemas/gschemas.compiled
